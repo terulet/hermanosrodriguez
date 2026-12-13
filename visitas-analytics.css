@@ -1,0 +1,28 @@
+.mr-analytics-banner {
+  position: fixed;
+  inset: auto 1rem 5.5rem;
+  z-index: 9999;
+  width: min(28rem, calc(100% - 2rem));
+  padding: 1rem;
+  background: #fff;
+  color: #242323;
+  border: 1px solid #777;
+  border-radius: .5rem;
+  box-shadow: 0 .25rem 1rem #0003;
+  font: normal 1rem/1.45 system-ui, sans-serif;
+}
+.mr-analytics-banner[hidden] { display: none; }
+.mr-analytics-banner p { margin: .4rem 0 .7rem; }
+.mr-analytics-banner a { color: #123b59; text-decoration: underline; }
+.mr-analytics-banner div { display: flex; gap: .5rem; flex-wrap: wrap; }
+.mr-analytics-banner button, .mr-analytics-settings {
+  color: #242323;
+  background: #fff;
+  border: 1px solid #555;
+  border-radius: .25rem;
+  min-height: 2.75rem;
+  padding: .35rem .65rem;
+  font: inherit;
+  cursor: pointer;
+}
+.mr-analytics-settings { margin: .5rem; }

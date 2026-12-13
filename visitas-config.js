@@ -1,0 +1,1 @@
+window.HRODRIGUEZ_GA4_ID = 'G-EBLDGDQW31';
