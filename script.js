@@ -9,7 +9,7 @@
   // Número de WhatsApp principal (formato internacional, sin + ni espacios).
   // Carlos: 34687242997 · Manolo: 34615959391
   var WHATSAPP_NUMERO = "34687242997";
-  var WHATSAPP_TEXTO  = "Hola, me gustaría pedir información sobre un proyecto.";
+  var WHATSAPP_TEXTO  = "Hola, os escribo desde la web. Me gustaría pedir información sobre un proyecto.";
 
   // Fecha aproximada de inicio. Cambiar por la fecha real de inicio si se conoce.
   var START_DATE = "1975-01-01";
@@ -353,7 +353,7 @@
 
     // Construye el resumen legible del proyecto
     function construirResumen() {
-      return "Nueva solicitud de presupuesto\n" +
+      return "Nueva solicitud de presupuesto desde la web\n" +
              "Tipo de proyecto: " + data.necesidad + "\n" +
              "Municipio: " + data.municipio + "\n" +
              "Plazo: " + data.plazo + "\n" +
