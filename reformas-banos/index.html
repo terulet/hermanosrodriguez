@@ -12,7 +12,6 @@
 <meta property="og:url" content="https://hermanosrodriguez1975.es/reformas-banos/"/>
 <meta property="og:title" content="Reformas de baños en Roses | Hermanos Rodríguez"/>
 <meta property="og:description" content="Reforma de baño en Roses y el Alt Empordà con una empresa familiar desde 1975. Un baño suele estar listo en 1 o 2 semanas. Visita y presupuesto gratis."/>
-<meta property="og:image" content="https://hermanosrodriguez1975.es/images/project-2.jpg"/>
 <meta property="og:locale" content="es_ES"/>
 <meta property="og:site_name" content="Construcciones Hermanos Rodríguez"/>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 160'%3E%3Crect width='220' height='160' rx='28' fill='%23181410'/%3E%3Cpath d='M30 96 L110 44 L190 96' fill='none' stroke='%23F2EFE9' stroke-width='18' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ctext x='110' y='118' text-anchor='middle' font-family='Arial Black,sans-serif' font-weight='900' font-size='62' fill='%23F15A24'%3EH.R%3C/text%3E%3C/svg%3E"/>
@@ -610,9 +609,11 @@ a{color:inherit}
 .hero--servicio{min-height:0;padding:6.4rem 0 3.4rem}
 .migas{font-size:.78rem;color:rgba(252,251,248,.6);margin-bottom:1rem}
 .migas a{color:inherit}
-.hero__foto{border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);background:var(--negro-2)}
-.hero__foto img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.hero__foto figcaption{font-size:.74rem;color:rgba(252,251,248,.6);padding:.6rem .9rem}
+.hero--servicio,.final{background-color:var(--negro);
+  background-image:linear-gradient(rgba(252,251,248,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(252,251,248,.035) 1px,transparent 1px);
+  background-size:28px 28px}
+.parte--contacto .btn{width:100%;margin-top:.7rem}
+.parte--contacto .parte__sub{margin-bottom:.6rem}
 .incluye{padding:clamp(3.6rem,8vw,6rem) 0}
 .incluye .serv{cursor:default}
 .incluye .serv:hover{transform:none;border-color:var(--linea);box-shadow:none}
@@ -674,7 +675,6 @@ a{color:inherit}
 
 <main>
 <section class="hero hero--servicio" id="inicio">
-  <div class="hero__bg"><img src="/images/history.jpg" alt="" fetchpriority="high"/></div>
   <div class="container hero__grid">
     <div>
       <p class="migas"><a href="/">Inicio</a> › Reformas de baños</p>
@@ -684,19 +684,14 @@ a{color:inherit}
       <div class="hero__ticks">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Visita y presupuesto gratis, sin compromiso</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Presupuesto cerrado y por escrito en 48 horas</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Un baño suele estar listo en 1 o 2 semanas</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Hablas siempre con quien hace la obra</span>
       </div>
-      <div class="hero__cta">
-        <a href="/#presupuesto" class="btn btn--naranja">Pedir presupuesto gratis</a>
-        <a href="https://wa.me/34687242997?text=Hola%2C%20os%20escribo%20desde%20la%20web.%20Quiero%20pedir%20presupuesto%20para%20reformar%20un%20ba%C3%B1o." target="_blank" rel="noopener" class="btn btn--wa">WhatsApp</a>
-      </div>
-      <div class="hero__phones">
-        <a href="tel:+34687242997">Carlos · 687 242 997</a>
-        <a href="tel:+34615959381">Sergio · 615 959 381</a>
-      </div>
     </div>
-    <figure class="hero__foto">
-      <img src="/images/project-2.jpg" alt="Baño reformado con ducha a ras de suelo y mueble de madera" width="800" height="600"/>
-      <figcaption>Imagen representativa. Próximamente, trabajos reales de la empresa.</figcaption>
-    </figure>
+    <div class="parte parte--contacto">
+      <h2>Pide precio para tu baño</h2>
+      <p class="parte__sub">Te atendemos nosotros, no una centralita. La visita y el presupuesto son gratis.</p>
+      <a href="https://wa.me/34687242997?text=Hola%2C%20os%20escribo%20desde%20la%20web.%20Quiero%20pedir%20presupuesto%20para%20reformar%20un%20ba%C3%B1o." target="_blank" rel="noopener" class="btn btn--wa">Escribir por WhatsApp</a>
+      <a href="/#presupuesto" class="btn btn--naranja">Pedir presupuesto gratis</a>
+      <span class="parte__tel">O llámanos: <a href="tel:+34687242997">Carlos · 687 242 997</a> · <a href="tel:+34615959381">Sergio · 615 959 381</a></span>
+    </div>
   </div>
 </section>
 
@@ -754,7 +749,6 @@ a{color:inherit}
 </section>
 
 <section class="final" id="contacto">
-  <div class="final__bg"><img src="/images/cta.jpg" alt="" loading="lazy" width="1920" height="1000"/></div>
   <div class="container">
     <h2>¿Hablamos de tu baño?</h2>
     <p>Cuéntanos qué quieres hacer hoy y tendrás tu presupuesto en 48 horas. Gratis, por escrito y sin compromiso.</p>
