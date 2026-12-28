@@ -50,8 +50,8 @@ Web de una sola página (landing) en **HTML + CSS + JavaScript puro**. Sin frame
   /images/slider-resultado-final.jpg
   ```
 
-  **Slider "El cambio se ve":** las imágenes `slider-obra-en-marcha.jpg` y `slider-resultado-final.jpg` son representativas (entorno mediterráneo). Cuando la empresa tenga fotos reales de obras, sustituir esos dos archivos manteniendo los nombres. Los textos usan "Obra en marcha" / "Resultado final" (no "antes/después" ni "misma vivienda") porque no son el mismo ángulo.
-- Las imágenes incluidas ahora son **genéricas/representativas**. Sustitúyelas por fotos reales cuando las tengas (manteniendo los mismos nombres). Hasta entonces, los textos `alt` y la galería **no afirman** que sean obras de la empresa.
+  **Slider "El cambio se ve":** las imágenes `slider-obra-en-marcha.jpg` y `slider-resultado-final.jpg` se pueden cambiar: cuando la empresa tenga fotos nuevas de obras, sustituir esos dos archivos manteniendo los nombres. Los textos usan "Obra en marcha" / "Resultado final" (no "antes/después" ni "misma vivienda") porque no son el mismo ángulo.
+- Para cambiar una imagen, sustituye el archivo manteniendo el mismo nombre.
 
 ### 2. Dominio (SEO)
 Cuando tengas el dominio confirmado, cambia la URL en estos puntos de `index.html` (están marcados con comentarios `DOMINIO PENDIENTE`):
