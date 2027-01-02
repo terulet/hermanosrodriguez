@@ -90,7 +90,7 @@
       localStorage.setItem(key, JSON.stringify({ choice: value, id, expires: Date.now() + consentDuration }));
     } catch { return; }
     banner.hidden = true;
-    settings.focus();
+    settings.focus({ preventScroll: true });
     if (value === 'accepted') analytics();
     else {
       window['ga-disable-' + id] = true;
